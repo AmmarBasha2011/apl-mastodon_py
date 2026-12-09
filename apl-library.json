@@ -1,20 +1,20 @@
 {
-  "name": "mastodon_py",
-  "package": "Mastodon.py",
-  "version": "1.0.0",
-  "title": "مكتبة mastodon_py — مكتبة mastodon للغة APL للغة APL",
-  "description": "مكتبة mastodon للغة APL. كلمات عربية للغة APL تلف حزمة mastodon.",
-  "entry": "mastodon_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Mastodon.py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mastodon_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mastodon_py"
+ "name": "mastodon_py",
+ "package": "Mastodon.py",
+ "version": "1.0.0",
+ "title": "مكتبة mastodon_py للغة APL",
+ "description": "مكتبة mastodon للغة APL. كلمات عربية للغة APL تلف حزمة mastodon.",
+ "entry": "mastodon_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Mastodon.py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mastodon_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mastodon_py"
 }
